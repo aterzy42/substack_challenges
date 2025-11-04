@@ -1,4 +1,4 @@
-# Substack Analytics Challenges Dashboard
+# Substack Analytics Challenges
 
 An interactive dashboard designed for SQL challenges. Each challenge provides a DuckDB database, optional markdown instructions, and an Entity-Relationship Diagram (ERD).
 
