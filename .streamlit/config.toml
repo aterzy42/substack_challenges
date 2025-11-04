@@ -1,0 +1,12 @@
+[theme]
+base="light"
+primaryColor="#099669"             # Soft green for buttons and highlights
+backgroundColor="#F1EEE6"          # Light, warm neutral background
+secondaryBackgroundColor="#E6E2D8" # Slightly darker for panels, sidebars
+textColor="#4f4c44"                # Dark gray for readability
+font="sans serif"                  # Clean modern font
+
+[server]
+headless=true
+port=8501
+enableCORS=false
